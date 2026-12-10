@@ -57,7 +57,7 @@ int main() {
 		cout << "Call " << i + 1 << ": " << bingoLetter(ball) << "-" << ball;
 		made++;
 		if (onCard(card, ball)) {
-			cout << " On your card!";
+			cout << "  On your card!";
 			hits++;
 		}
 		if (all || i == NUM_BALLS - 1) {
