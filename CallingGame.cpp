@@ -70,3 +70,12 @@ int main() {
 }
 
 
+// Function declarations
+
+char bingoLetter(int number) {
+	return "BINGO"[(number - 1) / 15];
+
+}
+
+
+
