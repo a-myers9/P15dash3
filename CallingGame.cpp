@@ -8,7 +8,7 @@
 
 using namespace std;
 
-// Constants
+// Global Constants
 const int SIZE = 5;
 const int FREE = 0;
 const int NUM_BALLS = 75;
